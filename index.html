@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body class="bg-slate-500">
+  <header class="head">
+    <div class="max-w-[1200px] mx-auto">
+     <nav class="bigger">
+        <div class="big flex justify-between text-lg">
+          <a href="./test.html">
+          <p>Quick Start</p>
+        </a>
+        <p>Countries</p>
+        <div>
+          <p class="p">Country<span>Flags</span></p>
+        </div>
+        <p>Themes</p>
+        <p>Sizes</p>        
+        </div>
+     </nav>
+    </div>
+  </header>
+    <main>
+        <section class="max-w-[1200px] mx-auto">
+          <div class="b">
+            <h1 class="text-center text-black">Supported countries</h1>
+          <p class="text-center text-gray-700">Search & Sort</p>
+          </div>
+
+          <div class="flex gap-2 justify-center mb-4">
+            <input id="search" type="text" placeholder="Search country..." class="p-2 rounded bg-white">
+            <select id="sortName" class="p-2 rounded bg-white">
+              <option value="az">A → Z</option>
+              <option value="za">Z → A</option>
+            </select>
+            <button id="showBtn" class="bg-green-400 px-4 rounded">Search</button>
+          </div>
+    
+          <div id="row" class="flex justify-between gap-4 items-center flex-wrap">
+          </div>
+        </section>
+      </main>
+    <script defer src="./script.js"></script>
+</body>
+</html>
